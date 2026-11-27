@@ -1,0 +1,1 @@
+Sorry — I ran the cleanup script on production instead of staging; the good news is the database is now fully GDPR compliant, because it no longer contains any personal data.
